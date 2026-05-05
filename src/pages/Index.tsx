@@ -1,16 +1,26 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { CartProvider } from "@/context/CartContext";
+import Header from "@/components/enchantee/Header";
+import Hero from "@/components/enchantee/Hero";
+import ServicesGrid from "@/components/enchantee/ServicesGrid";
+import ReservationForm from "@/components/enchantee/ReservationForm";
+import Reviews from "@/components/enchantee/Reviews";
+import Contact from "@/components/enchantee/Contact";
+import Footer from "@/components/enchantee/Footer";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+const Index = () => (
+  <CartProvider>
+    <div className="min-h-screen bg-background">
+      <Header />
+      <main>
+        <Hero />
+        <ServicesGrid />
+        <ReservationForm />
+        <Reviews />
+        <Contact />
+      </main>
+      <Footer />
     </div>
-  );
-};
-
-const Index = PlaceholderIndex;
+  </CartProvider>
+);
 
 export default Index;
