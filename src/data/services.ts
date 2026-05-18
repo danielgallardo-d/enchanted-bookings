@@ -1,59 +1,73 @@
-import { Service } from "@/context/CartContext";
+export interface Service {
+  id: string;
+  name: string;
+  priceLabel: string;
+  image: string;
+  description: string;
+}
 
 export const SERVICES: Service[] = [
   {
-    id: "manicura",
-    name: "Manicura Profesional",
-    price: 1200,
-    priceLabel: "1,200 CUP",
-    oldPrice: "1,500 CUP",
+    id: "faciales",
+    name: "Faciales",
+    priceLabel: "3,500 CUP",
     image:
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80",
-    description: "Cuidado completo de uñas, esmaltado y acabado profesional.",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Limpieza profunda, exfoliación e hidratación para una piel radiante y renovada.",
   },
   {
-    id: "cejas-arreglo",
-    name: "Arreglo de Cejas (Hilo / Cera / Tinte)",
-    price: 500,
-    priceLabel: "500 CUP",
+    id: "pestanas",
+    name: "Pestañas",
+    priceLabel: "2,200 CUP",
     image:
-      "https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=800&q=80",
-    description: "Diseño y depilación con hilo, cera o tinte profesional.",
+      "https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Extensiones y lifting de pestañas para una mirada intensa y natural.",
   },
   {
     id: "microblading",
-    name: "Microblading + Perfilado de Cejas",
-    price: 2800,
-    priceLabel: "2,800 CUP",
+    name: "Microblading",
+    priceLabel: "5,500 CUP",
     image:
-      "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80",
-    description: "Cejas perfectas pelo a pelo con técnica semipermanente.",
+      "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Cejas pelo a pelo con técnica semipermanente de máxima precisión.",
   },
   {
-    id: "lip-blush",
-    name: "Tatuaje de Labios (Lip Blush)",
-    price: 7800,
+    id: "powder-brows",
+    name: "Powder Brows",
+    priceLabel: "6,500 CUP",
+    image:
+      "https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Efecto sombreado suave y elegante, ideal para un acabado tipo maquillaje.",
+  },
+  {
+    id: "delineado-permanente",
+    name: "Delineado Permanente",
+    priceLabel: "5,000 CUP",
+    image:
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Mirada definida y duradera con un trazo fino, simétrico y natural.",
+  },
+  {
+    id: "micropigmentacion-labios",
+    name: "Micropigmentación de Labios",
     priceLabel: "7,800 CUP",
     image:
-      "https://images.unsplash.com/photo-1588006173527-6d78bc0bbb1c?auto=format&fit=crop&w=800&q=80",
-    description: "Color natural y duradero para unos labios radiantes.",
+      "https://images.unsplash.com/photo-1588006173527-6d78bc0bbb1c?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Color natural, hidratación visual y volumen sutil para unos labios perfectos.",
   },
   {
-    id: "facial",
-    name: "Exfoliación + Limpieza Facial",
-    price: 3500,
-    priceLabel: "3,500 CUP",
+    id: "podologia",
+    name: "Podología",
+    priceLabel: "2,800 CUP",
     image:
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
-    description: "Limpieza profunda, exfoliación e hidratación premium.",
-  },
-  {
-    id: "mini-tattoo",
-    name: "Mini Tatuajes Personalizados",
-    price: 4500,
-    priceLabel: "Desde 4,500 CUP",
-    image:
-      "https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=800&q=80",
-    description: "Diseños únicos de 3 a 5 cm hechos a tu medida.",
+      "https://images.unsplash.com/photo-1519415943484-9fa1873496d4?auto=format&fit=crop&w=900&q=80",
+    description:
+      "Cuidado integral de los pies con técnicas profesionales e higiene premium.",
   },
 ];
