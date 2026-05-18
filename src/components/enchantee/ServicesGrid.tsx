@@ -21,7 +21,7 @@ const ServicesGrid = () => (
         {SERVICES.map((s) => (
           <article
             key={s.id}
-            className="group bg-card rounded-3xl overflow-hidden shadow-soft hover:shadow-elegant transition-smooth flex flex-col"
+            className="group bg-card rounded-2xl md:rounded-3xl overflow-hidden shadow-soft hover:shadow-elegant transition-smooth flex flex-col"
           >
             <div className="aspect-[4/3] overflow-hidden">
               <img
@@ -32,17 +32,17 @@ const ServicesGrid = () => (
               />
             </div>
 
-            <div className="p-6 md:p-7 flex flex-col flex-1">
-              <h3 className="font-display text-xl md:text-2xl text-foreground mb-2 leading-snug">
+            <div className="p-4 sm:p-5 md:p-6 flex flex-col flex-1">
+              <h3 className="font-display text-base sm:text-lg md:text-xl text-foreground mb-1.5 leading-snug">
                 {s.name}
               </h3>
-              <p className="font-body text-sm text-foreground/60 mb-5 leading-relaxed">
+              <p className="font-body text-xs sm:text-sm text-foreground/60 mb-4 leading-relaxed line-clamp-3">
                 {s.description}
               </p>
 
               <div className="mt-auto">
-                <div className="mb-5">
-                  <span className="font-display font-semibold text-3xl text-primary">
+                <div className="mb-3 sm:mb-4">
+                  <span className="font-display font-semibold text-xl sm:text-2xl md:text-2xl text-primary">
                     {s.priceLabel}
                   </span>
                 </div>
@@ -51,10 +51,11 @@ const ServicesGrid = () => (
                   href={reserveService(s.name)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-gradient-rose text-primary-foreground shadow-soft hover:shadow-elegant hover:scale-[1.02] transition-smooth font-body text-sm font-medium"
+                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-2 rounded-full bg-gradient-rose text-primary-foreground shadow-soft hover:shadow-elegant hover:scale-[1.02] transition-smooth font-body text-xs sm:text-sm font-medium"
                 >
                   <MessageCircle className="w-4 h-4" />
-                  Reservar por WhatsApp
+                  <span className="hidden sm:inline">Reservar por WhatsApp</span>
+                  <span className="sm:hidden">Reservar</span>
                 </a>
               </div>
             </div>
