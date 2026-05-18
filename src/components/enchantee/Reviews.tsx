@@ -2,24 +2,27 @@ import { Star } from "lucide-react";
 
 const REVIEWS = [
   {
-    name: "María G.",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
-    text: "Excelente atención, el tatuaje de cejas quedó natural. Llevo años viniendo y nunca me han fallado.",
+    name: "Camila R.",
+    avatar:
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+    text: "Un lugar precioso y muy profesional. Mis powder brows quedaron impecables, súper naturales.",
   },
   {
-    name: "Laura P.",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
-    text: "El lip blush superó todas mis expectativas. Profesionalismo, higiene y un trato encantador.",
+    name: "Adriana M.",
+    avatar:
+      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80",
+    text: "El trato es encantador y la higiene impecable. Salí de mi facial con la piel como nueva.",
   },
   {
-    name: "Daniela R.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-    text: "Mi limpieza facial favorita en La Habana. Salgo siempre con la piel renovada y radiante.",
+    name: "Lucía F.",
+    avatar:
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    text: "La micropigmentación de labios superó todas mis expectativas. Volveré sin dudarlo.",
   },
 ];
 
 const Reviews = () => (
-  <section id="resenas" className="py-24 bg-background">
+  <section id="resenas" className="py-24 bg-secondary/30">
     <div className="container mx-auto px-4">
       <div className="text-center mb-16">
         <p className="font-body text-xs tracking-[0.3em] uppercase text-accent mb-3">

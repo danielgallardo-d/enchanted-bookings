@@ -1,8 +1,5 @@
 import { Instagram, Facebook, MessageCircle, MapPin } from "lucide-react";
-
-const OWNER_PHONE =
-  (import.meta.env.VITE_OWNER_PHONE as string | undefined) ?? "+5351234567";
-const wa = `https://wa.me/${OWNER_PHONE.replace(/[^\d]/g, "")}`;
+import { reserveGeneral } from "@/lib/whatsapp";
 
 const Contact = () => (
   <section id="contacto" className="py-24 bg-gradient-hero">
@@ -22,7 +19,7 @@ const Contact = () => (
             <MapPin className="w-6 h-6 text-primary mt-1" />
             <div>
               <h3 className="font-display text-xl text-foreground mb-1">Dirección</h3>
-              <p className="font-body text-foreground/70">La Habana, Vedado · Cuba</p>
+              <p className="font-body text-foreground/70">Virtudes, Pinar del Río · Cuba</p>
             </div>
           </div>
 
@@ -45,7 +42,7 @@ const Contact = () => (
               <Facebook className="w-4 h-4" /> Facebook
             </a>
             <a
-              href={wa}
+              href={reserveGeneral()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-gradient-gold text-white font-body text-sm shadow-gold hover:scale-105 transition-smooth"
@@ -57,8 +54,8 @@ const Contact = () => (
 
         <div className="rounded-3xl overflow-hidden shadow-elegant aspect-square md:aspect-auto">
           <iframe
-            title="Mapa Enchantée"
-            src="https://www.google.com/maps?q=23.1331,-82.3838&hl=es&z=15&output=embed"
+            title="Mapa Enchantée — Virtudes, Pinar del Río"
+            src="https://www.google.com/maps?q=Virtudes,+Pinar+del+R%C3%ADo,+Cuba&hl=es&z=14&output=embed"
             className="w-full h-full min-h-[300px] border-0"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
