@@ -39,8 +39,7 @@ export const SERVICES: Service[] = [
     id: "powder-brows",
     name: "Powder Brows",
     priceLabel: "6,500 CUP",
-    image:
-      "https://images.unsplash.com/photo-1599751449128-eb7249c3d6b1?auto=format&fit=crop&w=900&q=80",
+    image: "/images/powder-brows.jpg",
     description:
       "Efecto sombreado suave y elegante, ideal para un acabado tipo maquillaje.",
   },
