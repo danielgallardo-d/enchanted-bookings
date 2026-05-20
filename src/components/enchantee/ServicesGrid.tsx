@@ -40,7 +40,7 @@ const ServicesGrid = () => (
                 loading={idx < 2 ? "eager" : "lazy"}
                 decoding="async"
                 fetchPriority={idx < 2 ? "high" : "auto"}
-                className="w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700"
+                className={`w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700 ${s.id === "delineado-permanente" ? "object-left" : "object-center"}`}
               />
             </div>
 
