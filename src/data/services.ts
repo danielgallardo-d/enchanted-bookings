@@ -56,8 +56,7 @@ export const SERVICES: Service[] = [
     id: "micropigmentacion-labios",
     name: "Micropigmentación de Labios",
     priceLabel: "7,800 CUP",
-    image:
-      "https://images.unsplash.com/photo-1503236823255-94609f598e71?auto=format&fit=crop&w=900&q=80",
+    image: "/images/labios.jpg",
     description:
       "Color natural, hidratación visual y volumen sutil para unos labios perfectos.",
   },
