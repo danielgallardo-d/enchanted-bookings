@@ -22,8 +22,7 @@ export const SERVICES: Service[] = [
     id: "pestanas",
     name: "Pestañas",
     priceLabel: "2,200 CUP",
-    image:
-      "https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=900&q=80",
+    image: "/images/pestanas.jpg",
     description:
       "Extensiones y lifting de pestañas para una mirada intensa y natural.",
   },
