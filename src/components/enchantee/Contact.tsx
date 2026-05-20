@@ -26,15 +26,15 @@ const Contact = () => (
           <h3 className="font-display text-xl text-foreground mb-4">Síguenos</h3>
           <div className="flex flex-wrap gap-3">
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/enchantee_86salondebelleza?igsh=aWw1bDkzaHhpM250"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-gradient-rose text-primary-foreground font-body text-sm shadow-soft hover:shadow-elegant transition-smooth"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-gradient-rose text-primary-foreground font-body text-sm shadow-soft hover:shadow-elegant hover:scale-105 transition-smooth"
             >
               <Instagram className="w-4 h-4" /> Instagram
             </a>
             <a
-              href="https://facebook.com"
+              href="https://www.facebook.com/share/18tWbUa8RF/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-secondary text-foreground font-body text-sm shadow-soft hover:shadow-elegant transition-smooth"
