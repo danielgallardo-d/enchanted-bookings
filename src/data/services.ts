@@ -48,8 +48,7 @@ export const SERVICES: Service[] = [
     id: "delineado-permanente",
     name: "Delineado Permanente",
     priceLabel: "5,000 CUP",
-    image:
-      "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80",
+    image: "/images/delineado.jpg",
     description:
       "Mirada definida y duradera con un trazo fino, simétrico y natural.",
   },
