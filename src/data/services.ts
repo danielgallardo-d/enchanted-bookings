@@ -72,8 +72,7 @@ export const SERVICES: Service[] = [
     id: "tatuajes-pequenos",
     name: "Tatuajes Pequeños",
     priceLabel: "3,200 CUP",
-    image:
-      "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=900&q=80",
+    image: "/images/tatuajes.jpg",
     description:
       "Tatuajes minimalistas y delicados con diseños personalizados.",
   },
