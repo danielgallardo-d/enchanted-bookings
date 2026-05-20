@@ -64,8 +64,7 @@ export const SERVICES: Service[] = [
     id: "podologia",
     name: "Podología",
     priceLabel: "2,800 CUP",
-    image:
-      "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=80",
+    image: "/images/podologia.jpg",
     description:
       "Cuidado integral de los pies en un ambiente tipo spa, limpio y relajante.",
   },
