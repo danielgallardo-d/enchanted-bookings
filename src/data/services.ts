@@ -30,8 +30,7 @@ export const SERVICES: Service[] = [
     id: "microblading",
     name: "Microblading",
     priceLabel: "5,500 CUP",
-    image:
-      "https://images.unsplash.com/photo-1620331317520-46c46cb8a0d2?auto=format&fit=crop&w=900&q=80",
+    image: "/images/microblading.jpg",
     description:
       "Cejas pelo a pelo con técnica semipermanente de máxima precisión.",
   },
