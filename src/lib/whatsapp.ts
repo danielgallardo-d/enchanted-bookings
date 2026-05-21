@@ -1,6 +1,6 @@
 // Número de WhatsApp del salón — editable fácilmente
 export const OWNER_PHONE =
-  (import.meta.env.VITE_OWNER_PHONE as string | undefined) ?? "+5351234567";
+  (import.meta.env.VITE_OWNER_PHONE as string | undefined) ?? "+5352797005";
 
 export const waLink = (message: string) => {
   const clean = OWNER_PHONE.replace(/[^\d]/g, "");
